@@ -1,0 +1,81 @@
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-image: url(https://images.unsplash.com/photo-1593113598332-cd288d649433
+);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: -1;
+}
+
+
+.container {
+    background: white;
+    padding: 60px;
+    width: 320px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 6px 0;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    background: #007bff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.result-card {
+    margin-bottom: 15px;
+}
+
+.progress-container {
+    background: #e0e0e0;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 18px;
+    margin-top: 6px;
+}
+
+.progress-bar {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(135deg, #28a745, #5dd39e);
+    border-radius: 20px;
+    transition: width 1s ease;
+}
+
+.vote-count {
+    font-size: 13px;
+    margin-top: 4px;
+}
